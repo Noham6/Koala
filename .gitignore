@@ -1,0 +1,24 @@
+# ===== BACKEND PYTHON =====
+koala-backend/.env
+koala-backend/__pycache__/
+koala-backend/*.pyc
+koala-backend/*.pyo
+koala-backend/.idea/
+koala-backend/venv/
+koala-backend/.venv/
+koala-backend/*.egg-info/
+koala-backend/dist/
+koala-backend/build/
+
+# ===== FRONTEND REACT =====
+koala-frontend/node_modules/
+koala-frontend/.idea/
+koala-frontend/build/
+koala-frontend/.env
+koala-frontend/.env.local
+koala-frontend/.env.production
+
+# ===== GÉNÉRAL =====
+.DS_Store
+Thumbs.db
+*.log
